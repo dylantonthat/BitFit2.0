@@ -33,7 +33,8 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-[Walkthrough](https://imgur.com/a/Fy12s1b)
+https://github.com/user-attachments/assets/254900e2-043f-402e-acfa-f746cab456db
+
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
